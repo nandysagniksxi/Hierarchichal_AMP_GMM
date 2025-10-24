@@ -1,0 +1,2 @@
+timestamp,pipeline,method,classifier,seed,accuracy,balanced_accuracy,f1_macro,precision_macro,recall_macro,log_loss,roc_auc_ovr,pr_auc_macro,brier,ece,notes,top3_accuracy,top5_accuracy
+2025-10-14T19:59:18,AMP-HD+LD,early_fusion,nonlinear,12,0.5560821484992101,0.5694275184275185,0.5122817421602616,0.5243510129288405,0.5176613803886532,,,0.6005156413399192,0.7312208272688134,0.24014540350221814,baseline split 90/10,,
